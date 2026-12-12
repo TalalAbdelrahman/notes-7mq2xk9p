@@ -1,0 +1,34 @@
+# Never commit unencrypted originals, drafts or secrets.
+# Only index.html, the encrypted .bin and robots.txt belong here.
+originals/
+private/
+raw/
+src/
+.env
+.env.*
+*.bak
+*.orig
+*.psd
+*.ai
+*.heic
+*.heif
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tif
+*.tiff
+*.gif
+*.mp3
+*.m4a
+*.wav
+*.aac
+*.flac
+*.mp4
+*.mov
+*.zip
+*.tar.gz
+draft*
+notes*
+*~private*
+.DS_Store
